@@ -14,6 +14,7 @@ can be found.
 - `tako.html` — Public gaming and anime/visual novel accounts
 - `stickyships.html` — Sticky Ships game page with screenshots
 - `privacy.html` — Privacy policy
+- `hundredline/` — Hundred Line endings flowchart, copied from the [Hundredline-flowchart](https://github.com/Jackhiles/Hundredline-flowchart) repo. To update it, copy `index.html`, `style.css`, `script.js` and `data.js` from that repo into this folder.
 
 ## Features
 
@@ -35,6 +36,7 @@ assets/
     gallery/
 images/
 videos/
+hundredline/
 index.html
 tako.html
 stickyships.html
