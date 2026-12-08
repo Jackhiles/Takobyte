@@ -638,3 +638,11 @@ body.klikcore .hero { background: linear-gradient(135deg, #0c1f1c 0%, #123a33 60
   box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
 }
 .kc-hero-shot img { display: block; width: 100%; height: auto; }
+
+/* ── Romulus page: the app's orange-to-pink icon ── */
+body.romulus { --accent: #ff7a45; --accent-dim: #e5603a; }
+body.romulus .logo span { color: #e0457b; }
+body.romulus .btn:not(.btn-outline),
+body.romulus .btn:not(.btn-outline):hover,
+body.romulus .back-to-top { color: #1a0b07; }
+body.romulus .hero { background: linear-gradient(135deg, #12141b 0%, #2a1420 55%, #3d1a1c 100%); }

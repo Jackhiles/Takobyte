@@ -13,6 +13,7 @@ can be found.
 - `index.html` — Home, About, Games, and Homelab sections
 - `tako.html` — Public gaming and anime/visual novel accounts
 - `stickyships.html` — Sticky Ships game page with screenshots
+- `romulus.html` — Romulus (RomM client for the Steam Deck) page with screenshots and download links; images in `assets/img/romulus/`
 - `privacy.html` — Privacy policy
 - `hundredline/` — Hundred Line endings flowchart, copied from the [Hundredline-flowchart](https://github.com/Jackhiles/Hundredline-flowchart) repo. To update it, copy `index.html`, `style.css`, `script.js` and `data.js` from that repo into this folder.
 

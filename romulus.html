@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Romulus — TakoByte</title>
+  <meta name="description" content="Romulus: a free, open-source, controller-first RomM client for the Steam Deck. Browse your RomM library, download games on demand, play them through RetroDECK and keep saves in sync.">
+  <meta property="og:title" content="Romulus">
+  <meta property="og:description" content="A controller-first RomM client for the Steam Deck: download, play through RetroDECK and keep your saves in sync.">
+  <meta property="og:url" content="https://takobyte.net/romulus.html">
+  <meta property="og:image" content="https://takobyte.net/assets/img/romulus/gallery/systems.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://takobyte.net/assets/img/romulus/gallery/systems.jpg">
+  <meta name="theme-color" content="#ff7a45">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=3.7">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Raleway:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="romulus">
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">Tako<span>Byte</span></a></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#games">Games</a></li>
+        <li><a href="index.html#homelab">Homelab</a></li>
+        <li><a href="tako.html">Accounts</a></li>
+        <li><a href="stickyships.html">Sticky Ships</a></li>
+        <li><a href="klikcore.html">KlikCore 2</a></li>
+        <li><a href="romulus.html" class="active">Romulus</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <img class="rk-logo" src="assets/img/romulus/icon.png" alt="" width="128" height="128">
+      <h1>Rom<span>ulus</span></h1>
+      <p class="hero-sub">Your RomM library on the Steam Deck, made for the controller: browse it, download a game, press A and play.</p>
+      <div class="hero-btns">
+        <a href="#download" class="btn scrollto">Download</a>
+        <a href="#screenshots" class="btn btn-outline scrollto">Screenshots</a>
+        <a href="https://github.com/Jackhiles/Romulus" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="hero-note"><span id="rkVersion">Latest release</span> · Free and open source · Steam Deck, Linux, Android</p>
+      <a href="#screenshots" class="scrollto kc-hero-shot"><img src="assets/img/romulus/gallery/systems.jpg" alt="Romulus' systems carousel on the Steam Deck" width="1280" height="800"></a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About</h2>
+      <p class="section-text">
+        Romulus is a fast, fullscreen client for <a href="https://github.com/rommapp/romm" target="_blank" rel="noopener">RomM</a>,
+        the self-hosted game library. It shows your whole RomM collection on the Steam Deck in a big-picture interface
+        built for the controller, downloads games when you want them, and plays them through
+        <a href="https://retrodeck.net" target="_blank" rel="noopener">RetroDECK</a>.
+      </p>
+      <p class="section-text">
+        Romulus is added to Steam once, as a single shortcut, so your Steam library doesn't fill up with a shortcut for every game.
+        Saves, save states and BIOS files go to RomM and back, so you can pick a game up on another device where you left off. Your library is cached on the Deck,
+        so browsing stays quick, even away from home.
+      </p>
+      <p class="section-text">
+        You need your own RomM server and RetroDECK. Romulus includes no games, BIOS files or keys: it uses the ones already on your server.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <h2 class="section-title">Features</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Controller first</h3>
+          <p>Every screen works with the Deck's buttons, with the controls shown at the bottom of the screen. A system carousel, lists, grids and big covers, letter jumps and search, all without a touchscreen or keyboard.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Download on demand</h3>
+          <p>Download a game when you want to play it, straight into RetroDECK's folders. Downloads queue, resume where they stopped and are checked when they finish. Download a whole collection at once after checking it fits.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Play through RetroDECK</h3>
+          <p>Press A and the game starts in RetroDECK's emulator for that system. PlayStation Vita games install into Vita3K on their first play, PS3 games boot in RPCS3, and Switch games run in Eden.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Save sync</h3>
+          <p>Saves go to RomM after you play and come back before you play, for RetroArch, DuckStation, PCSX2, PPSSPP, Dolphin, Cemu, Vita3K and Eden. Save states sync too. Any save Romulus replaces is backed up first, and if two devices both saved, you choose which one to keep.</p>
+        </div>
+        <div class="feature-card">
+          <h3>BIOS from RomM</h3>
+          <p>Romulus checks RomM's BIOS files against the ones on your Deck and puts the missing ones in place. Switch keys and firmware go to Eden on their own.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Switch with Eden</h3>
+          <p>One button downloads Eden and installs it into RetroDECK, sets it as the Switch emulator and maps the Steam Deck's controls.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Find something to play</h3>
+          <p>Continue playing, games already on the Deck, your RomM collections and favourites. Surprise me picks a random game, and Discover lets you flick through your library and keep the games you like.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Your RomM data</h3>
+          <p>Play time and last played go back to RomM. Mark games as playing, backlog, finished or 100%, rate them and read their manuals. RetroAchievements progress shows for each game.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Three interfaces</h3>
+          <p>Classic, with carousels and lists; Shelves, with rows of games to jump back into; and Showcase, with big artwork and tabs. Pick the Dark or the bright Handheld theme, your highlight colour and the interface size.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Music and sounds</h3>
+          <p>Each game's soundtrack plays on its page, from RomM or your own music folder, and menu sounds go with every press. Both have their own volume and can be turned off.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Sign in with your phone</h3>
+          <p>Enter your server's address, then approve the pairing code on your phone. No typing your password on the Deck (but you can if you'd like).</p>
+        </div>
+        <div class="feature-card">
+          <h3>Updates itself</h3>
+          <p>When a new version is out, Romulus says so when it starts and installs it from Settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="screenshots">
+    <div class="container">
+      <h2 class="section-title">Screenshots</h2>
+      <p class="section-text">The games and covers below were made up for these screenshots; on your Deck you'll see your own library.</p>
+      <div class="gallery-grid gallery-wide shots">
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/systems.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/systems.jpg" alt="The systems carousel, with collections and every system on your RomM server." loading="lazy"></a>
+          <figcaption>The systems carousel, with collections and every system on your RomM server.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/games.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/games.jpg" alt="A system's games as a grid, with the focused game's details." loading="lazy"></a>
+          <figcaption>A system's games as a grid, with the focused game's details.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/game.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/game.jpg" alt="A game's page: download, play, favourite and achievements." loading="lazy"></a>
+          <figcaption>A game's page: download, play, favourite and achievements.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/discover.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/discover.jpg" alt="Discover: flick through random games and keep the ones you like." loading="lazy"></a>
+          <figcaption>Discover: flick through random games and keep the ones you like.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/shelves.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/shelves.jpg" alt="The Shelves interface: jump back in, games on this Deck and your library." loading="lazy"></a>
+          <figcaption>The Shelves interface: jump back in, games on this Deck and your library.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/showcase.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/showcase.jpg" alt="The Showcase interface: big artwork, with tabs for home, systems, favourites and more." loading="lazy"></a>
+          <figcaption>The Showcase interface: big artwork, with tabs for home, systems, favourites and more.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/showcase-games.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/showcase-games.jpg" alt="A system's games in Showcase." loading="lazy"></a>
+          <figcaption>A system's games in Showcase.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/handheld.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/handheld.jpg" alt="The bright Handheld theme." loading="lazy"></a>
+          <figcaption>The bright Handheld theme.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="assets/img/romulus/gallery/settings.jpg" target="_blank" rel="noopener"><img src="assets/img/romulus/gallery/settings.jpg" alt="Appearance settings: interface, theme, highlight colour and size." loading="lazy"></a>
+          <figcaption>Appearance settings: interface, theme, highlight colour and size.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="container">
+      <h2 class="section-title">Download</h2>
+      <p class="section-text">Each button downloads the newest release. Romulus updates itself after that.</p>
+      <div class="rk-downloads">
+        <div class="feature-card rk-dl">
+          <h3>Steam Deck</h3>
+          <p>In Desktop Mode, download it into <code>~/Applications</code>, right-click → Properties → Permissions → "Is executable", and open it. Sign in to RomM, then Settings → System → Add to Steam, and start Romulus from Gaming Mode.</p>
+          <a class="btn" href="https://github.com/Jackhiles/Romulus/releases/latest/download/Romulus-x86_64.AppImage">Download for Steam Deck</a>
+        </div>
+        <div class="feature-card rk-dl">
+          <h3>Linux</h3>
+          <p>For other Linux desktops with the RetroDECK Flatpak installed. Make the AppImage executable and run it (Arch-based systems may need <code>fuse2</code>). Prefer the <a class="rk-alt" href="https://github.com/Jackhiles/Romulus/releases/latest/download/Romulus-x86_64.flatpak">Flatpak</a>?</p>
+          <a class="btn" href="https://github.com/Jackhiles/Romulus/releases/latest/download/Romulus-x86_64.AppImage">Download for Linux</a>
+        </div>
+        <div class="feature-card rk-dl">
+          <h3>Android</h3>
+          <p>For handhelds like the Retroid Pocket, AYN Odin and Anbernic (Android 7 or newer, 64-bit ARM). Games go to the shared <code>ROMs</code> folder and open in the emulator you choose. Save sync and BIOS downloads are Deck and Linux only for now.</p>
+          <a class="btn" href="https://github.com/Jackhiles/Romulus/releases/latest/download/Romulus-android.apk">Download for Android</a>
+        </div>
+      </div>
+      <p class="fine-print">
+        Romulus is a free, independent project and is not affiliated with or endorsed by RomM, RetroDECK, Valve or
+        the makers of any emulator. Steam and Steam Deck are trademarks of Valve Corporation. Romulus includes no games,
+        BIOS files or keys.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+      <div>
+        <h4>Contact</h4>
+        <p><a href="mailto:takobytedev@gmail.com">takobytedev@gmail.com</a></p>
+        <p>Discord: takobite</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <a href="index.html">Home</a><br>
+        <a href="index.html#games">Games</a><br>
+        <a href="https://github.com/Jackhiles/Romulus" target="_blank" rel="noopener">Romulus on GitHub</a><br>
+        <a href="tako.html">Accounts</a><br>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 TakoByte. All rights reserved.</div>
+  </footer>
+
+  <a href="#home" class="back-to-top scrollto" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="assets/js/main.js?v=3.0"></script>
+  <script>
+    // Show the newest version number (the download links work without this).
+    fetch('https://api.github.com/repos/Jackhiles/Romulus/releases/latest')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rel) {
+        if (rel && rel.tag_name) {
+          document.getElementById('rkVersion').textContent = 'Version ' + rel.tag_name.replace(/^v/, '');
+        }
+      })
+      .catch(function () {});
+  </script>
+</body>
+</html>
